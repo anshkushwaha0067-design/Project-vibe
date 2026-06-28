@@ -1,0 +1,6 @@
+{
+  "name": "Gamified Event and Task Reminder",
+  "description": "A prioritized task and event reminder application featuring a gamified point system, interactive leaderboard, and progressive reminders starting 4 days before events with text alerts and phone calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
